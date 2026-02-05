@@ -1,0 +1,6 @@
+@for (item of country(); track $index) {
+  <div class="bg-red">
+    <h2>Name:{{ item.name }}</h2>
+    <a [routerLink]="['/country', item.id]">See details</a>
+  </div>
+}

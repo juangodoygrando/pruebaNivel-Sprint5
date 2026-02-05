@@ -1,0 +1,14 @@
+
+  @if(selectedCountry()){
+    <div>
+    <h2>Name:{{ selectedCountry()!.name }}</h2>
+    <img src="{{ selectedCountry()!.image }}" alt=" imagen de {{ selectedCountry()!.name }}" />
+    <p>Ranking:{{ selectedCountry()!.ranking }}</p>
+  </div>
+  }@else{
+    <p>error al encontrar pais</p>
+  }
+  <div>
+    <button (click)="goToList()">Go to list</button>
+  </div>
+
